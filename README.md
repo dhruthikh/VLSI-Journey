@@ -1,4 +1,4 @@
-# VLSI-Learning
+# VLSI-Journey
 
 My VLSI and Semiconductor Technology Learning Jour# VLSI Journey
 
